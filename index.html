@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Yurii Franasiuk - CV</title>
+    <script src="script.js"></script>
     <link rel="stylesheet" href="styles.css" />
   </head>
 
@@ -15,17 +16,28 @@
           <p class="header__title">Full-Stack Developer</p>
         </div>
 
-        <div class="header__meta">
-          <span class="header__item">Ternopil, Ukraine</span>
-          <a class="header__link" href="tel:+380505127421">+380 50 512 74 21</a>
-          <a class="header__link" href="mailto:yurii.franasiuk@gmail.com">yurii.franasiuk@gmail.com</a>
-          <a
-            class="header__link header__link--accent"
-            href="https://www.linkedin.com/in/yurii-franasiuk/"
-            target="_blank"
+        <div class="header__actions">
+          <div class="header__meta">
+            <span class="header__item">Ternopil, Ukraine</span>
+            <a class="header__link" href="tel:+380505127421">+380 50 512 74 21</a>
+            <a class="header__link" href="mailto:yurii.franasiuk@gmail.com">yurii.franasiuk@gmail.com</a>
+            <a
+              class="header__link header__link--accent"
+              href="https://www.linkedin.com/in/yurii-franasiuk/"
+              target="_blank"
+            >
+              LinkedIn
+            </a>
+          </div>
+
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
           >
-            LinkedIn
-          </a>
+            <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+          </button>
         </div>
       </header>
 
@@ -236,5 +248,6 @@
         </section>
       </div>
     </main>
+
   </body>
 </html>
