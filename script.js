@@ -45,6 +45,7 @@
       try {
         localStorage.setItem("theme", nextTheme);
       } catch (error) {
+        document.documentElement.dataset.theme = nextTheme;
       }
 
       setTheme(nextTheme, toggle, icon);
