@@ -1,14 +1,360 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
-    <title>Résumé</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yurii Franasiuk - CV</title>
+    <script src="script.js"></script>
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
-    ― Hello World! &#x1F609;
+    <main class="resume">
+      <header class="header">
+        <div>
+          <h1 class="header__name">Yurii Franasiuk</h1>
+          <p class="header__title">Full-Stack Developer</p>
+        </div>
+
+        <div class="header__actions">
+          <div class="header__meta">
+            <span class="header__item">Ternopil, Ukraine</span>
+            <a class="header__link" href="tel:+380505127421">
+              +380 50 512 74 21
+            </a>
+            <a
+              class="header__link"
+              href="mailto:yurii.franasiuk@gmail.com"
+            >
+              yurii.franasiuk@gmail.com
+            </a>
+            <a
+              class="header__link header__link--accent"
+              href="https://www.linkedin.com/in/yurii-franasiuk/"
+              target="_blank"
+            >
+              LinkedIn
+            </a>
+          </div>
+
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+          >
+            <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="photo-card">
+          <img
+            src="assets/avatar.png"
+            alt="Yurii Franasiuk"
+            class="photo-card__image"
+          />
+        </div>
+
+        <article class="card card--summary">
+          <h2 class="card__title">Summary</h2>
+          <p class="card__text">
+            I am an Industrial Software Engineer from Ternopil with over 4 years
+            of experience in PLC/HMI programming. I am passionate about
+            full-stack web development and currently expanding my skills in Clean
+            Architecture, Domain-Driven Design, and Clean Code principles. I am
+            looking to transition into web development, where I can build modern,
+            scalable, and user-focused applications.
+          </p>
+        </article>
+
+        <article class="card card--interests">
+          <h2 class="card__title">Interests</h2>
+
+          <div class="tags">
+            <span class="tags__item">💻 Coding</span>
+            <span class="tags__item">🧑‍🎓 Studying</span>
+            <span class="tags__item">🚴 Cycling</span>
+            <span class="tags__item">🧱 Lego</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section experience">
+        <div class="section__header">
+          <h2 class="section__title">Experience</h2>
+          <span class="section__meta">4+ years</span>
+        </div>
+
+        <div class="experience__grid">
+          <article class="card experience-card">
+            <div class="experience-card__top">
+              <div class="experience-card__logo">BS</div>
+              <span class="experience-card__period">Soon</span>
+            </div>
+
+            <h3 class="experience-card__company">Binary Studio</h3>
+
+            <div class="experience-card__projects">
+              <section class="project project--blurred">
+                <div class="project__titles">
+                  <h4 class="project__title">Full-Stack Web Application</h4>
+                  <h4 class="project__title">Team Development Program</h4>
+                </div>
+
+                <p class="project__role">Full-Stack Developer</p>
+
+                <ul class="project__responsibilities">
+                  <li class="project__responsibility">
+                    Development of product features with React, TypeScript, and
+                    PostgreSQL
+                  </li>
+                  <li class="project__responsibility">
+                    Participation in code reviews, planning sessions, and team demos
+                  </li>
+                  <li class="project__responsibility">
+                    Implementation of REST API endpoints and reusable UI components
+                  </li>
+                </ul>
+              </section>
+              
+              <section class="project project--blurred">
+                <div class="project__titles">
+                  <h4 class="project__title">Full-Stack Web Application</h4>
+                  <h4 class="project__title">Team Development Program</h4>
+                </div>
+
+                <p class="project__role">Full-Stack Developer</p>
+
+                <ul class="project__responsibilities">
+                  <li class="project__responsibility">
+                    Development of product features with React, TypeScript, and
+                    PostgreSQL
+                  </li>
+                  <li class="project__responsibility">
+                    Participation in code reviews, planning sessions, and team demos
+                  </li>
+                  <li class="project__responsibility">
+                    Implementation of REST API endpoints and reusable UI components
+                  </li>
+                </ul>
+              </section>
+              
+              <section class="project project--blurred">
+                <div class="project__titles">
+                  <h4 class="project__title">Full-Stack Web Application</h4>
+                  <h4 class="project__title">Team Development Program</h4>
+                </div>
+
+                <p class="project__role">Full-Stack Developer</p>
+
+                <ul class="project__responsibilities">
+                  <li class="project__responsibility">
+                    Development of product features with React, TypeScript, and
+                    PostgreSQL
+                  </li>
+                  <li class="project__responsibility">
+                    Participation in code reviews, planning sessions, and team demos
+                  </li>
+                  <li class="project__responsibility">
+                    Implementation of REST API endpoints and reusable UI components
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </article>
+
+          <article class="card experience-card">
+            <div class="experience-card__top">
+              <div class="experience-card__logo">ID</div>
+              <span class="experience-card__period">2021 - Present</span>
+            </div>
+
+            <h3 class="experience-card__company">Inteldim</h3>
+
+            <div class="experience-card__projects">
+              <section class="project">
+                <div class="project__titles">
+                  <h4 class="project__title">
+                    Grain Elevator Control & Routing Software
+                  </h4>
+                  <h4 class="project__title">Grain Dryer Control Software</h4>
+                  <h4 class="project__title">Plant Watering Control Software</h4>
+                  <h4 class="project__title">Light Control Software</h4>
+                </div>
+
+                <p class="project__role">Industrial Software Engineer</p>
+
+                <ul class="project__responsibilities">
+                  <li class="project__responsibility">
+                    Design and development of control logic and user interfaces for
+                    industrial equipment
+                  </li>
+                  <li class="project__responsibility">
+                    Manual software testing and commissioning support
+                  </li>
+                </ul>
+              </section>
+
+              <section class="project">
+                <div class="project__titles">
+                  <h4 class="project__title">
+                    Licensing Management Software (Internal Project)
+                  </h4>
+                </div>
+
+                <p class="project__role">Software Engineer</p>
+
+                <ul class="project__responsibilities">
+                  <li class="project__responsibility">
+                    Design and implementation of business use cases
+                  </li>
+                  <li class="project__responsibility">
+                    Development of an admin panel for license management
+                  </li>
+                  <li class="project__responsibility">
+                    Development of an autonomous license validation API library for
+                    industrial equipment
+                  </li>
+                  <li class="project__responsibility">
+                    Application deployment and maintenance
+                  </li>
+                </ul>
+              </section>
+
+              <section class="project">
+                <div class="project__titles">
+                  <h4 class="project__title">
+                    Media Reports Telegram Bot (Internal Project)
+                  </h4>
+                </div>
+
+                <p class="project__role">Software Engineer</p>
+
+                <ul class="project__responsibilities">
+                  <li class="project__responsibility">
+                    Design and implementation of business use cases
+                  </li>
+                  <li class="project__responsibility">
+                    Development of Telegram bot features for media report management
+                  </li>
+                  <li class="project__responsibility">
+                    Application deployment and maintenance
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </article>
+
+          <article class="card experience-card">
+            <div class="experience-card__top">
+              <div class="experience-card__logo">M</div>
+              <span class="experience-card__period">2022</span>
+            </div>
+
+            <h3 class="experience-card__company">Magnise</h3>
+
+            <div class="experience-card__projects">
+              <section class="project">
+                <div class="project__titles">
+                  <h4 class="project__title">Finance Tracking (Internship Project)</h4>
+                </div>
+
+                <p class="project__role">Trainee Fullstack Developer</p>
+
+                <ul class="project__responsibilities">
+                  <li class="project__responsibility">
+                    Design and implementation of business use cases
+                  </li>
+                  <li class="project__responsibility">
+                    Development of a REST API application
+                  </li>
+                  <li class="project__responsibility">
+                    Development of an admin panel
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="resume__bottom">
+        <section class="section skills">
+          <h2 class="section__title">Skills</h2>
+
+          <div class="skills__grid">
+            <article class="card skill-card skill-card--wide">
+              <h3 class="skill-card__title">Technologies</h3>
+
+              <div class="skill-card__tags">
+                <span class="skill-card__tag">FastAPI</span>
+                <span class="skill-card__tag">aiogram</span>
+                <span class="skill-card__tag">SQLModel</span>
+                <span class="skill-card__tag">React</span>
+                <span class="skill-card__tag">Redux</span>
+                <span class="skill-card__tag">Postgres</span>
+                <span class="skill-card__tag">InfluxDB</span>
+                <span class="skill-card__tag">Keycloak</span>
+                <span class="skill-card__tag">Grafana</span>
+                <span class="skill-card__tag">Nginx</span>
+              </div>
+            </article>
+
+            <article class="card skill-card">
+              <h3 class="skill-card__title">Tools</h3>
+
+              <div class="skill-card__tags">
+                <span class="skill-card__tag">Figma</span>
+                <span class="skill-card__tag">Codex</span>
+              </div>
+            </article>
+
+            <article class="card skill-card">
+              <h3 class="skill-card__title">Languages</h3>
+
+              <div class="skill-card__tags">
+                <span class="skill-card__tag">English A2</span>
+                <span class="skill-card__tag">Ukrainian Native</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section education">
+          <h2 class="section__title">Education</h2>
+
+          <div class="education__list">
+            <article class="card education-card">
+              <div class="education-card__content">
+                <h3 class="education-card__title">Linux & Network Administration</h3>
+                <p class="education-card__place">PortaOne</p>
+              </div>
+
+              <span class="education-card__period">2025</span>
+            </article>
+
+            <article class="card education-card">
+              <div class="education-card__content">
+                <h3 class="education-card__title">Python Online Marathon</h3>
+                <p class="education-card__place">SoftServe</p>
+              </div>
+
+              <span class="education-card__period">2022</span>
+            </article>
+
+            <article class="card education-card">
+              <div class="education-card__content">
+                <h3 class="education-card__title">Automation and Computer Integrated Technologies</h3>
+                <p class="education-card__place">WUNU - Bachelor's & Master's degree</p>
+              </div>
+
+              <span class="education-card__period">2017 - 2023</span>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
   </body>
 </html>
